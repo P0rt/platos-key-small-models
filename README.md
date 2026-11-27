@@ -80,7 +80,7 @@ Run the pairs one at a time: two jobs sharing 4 cores ran several times slower.
   layers, the validation grid, the mutual nearest-neighbor grid, per-relation numbers,
   cluster bootstrap intervals over donor answers, and per-swap records:
   `test_swaps_list` holds each test swap as
-  `[relation, recipient subject, recipient answer, donor subject, donor answer]`, and
+  `[relation, donor subject, donor answer, recipient subject, recipient answer]`, and
   `raw_hits[method][i]` is 1 if swap `i` was a hit for that method.
 - `results/summary.json`: one row per pair.
 - `results/earlier_runs/`: two runs from before the filters below, kept on purpose.
